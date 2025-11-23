@@ -1,20 +1,20 @@
 # Cinema Room Manager
 
-A simple Java console application that manages a cinema room.  
-Users can view available seats, buy tickets, and check statistics such as the number of purchased tickets, percentage of occupancy, current income, and total income.
+Eine einfache Java-Konsolenanwendung, die einen Kinosaal verwaltet.  
+Benutzer können verfügbare Plätze anzeigen, Tickets kaufen und Statistiken wie die Anzahl verkaufter Tickets, prozentuale Auslastung, aktuelle Einnahmen und Gesamteinnahmen einsehen.
 
 ## Tech Stack
 - Java
 - IntelliJ IDEA Ultimate
 
-## Project Structure
-- **Cinema.java** – main application file  
-  Handles user input, menu navigation, ticket purchase logic, and income calculation.
+## Projektstruktur
+- **Cinema.java** – Hauptprogrammdatei  
+  Verarbeitet Benutzereingaben, Menü-Navigation, Ticketkauf-Logik und Einnahmenberechnung.
 
 ## Features
-- Display the current seating layout  
-- Purchase tickets with automatic seat validation  
-- Prevent double bookings  
-- Show real-time statistics (income, occupancy, total income)
+- Anzeige des aktuellen Sitzlayouts
+- Ticketkauf mit automatischer Sitzplatzvalidierung
+- Verhindern von Doppelbuchungen
+- Anzeige von Echtzeit-Statistiken (Einnahmen, Auslastung, Gesamteinnahmen)
 
-Project based on the **Hyperskill Java Developer Track**.
+Projekt basiert auf dem **Hyperskill Java Developer Track**.
